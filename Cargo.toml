@@ -1,0 +1,26 @@
+[package]
+name = "parallel-evm"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.91"
+publish = false
+
+[[bin]]
+name = "replay"
+path = "src/main.rs"
+
+[lib]
+name = "parallel_evm"
+
+[dependencies]
+revm = "43.0.3"
+alloy-consensus = { version = "2.1", features = ["k256", "serde"] }
+alloy-rpc-types-eth = { version = "2.1", features = ["serde"] }
+alloy-primitives = { version = "1.8", features = ["serde", "map-foldhash"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+flate2 = "1"
+imbl = "7"
+
+[profile.release]
+debug = "line-tables-only"
