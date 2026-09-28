@@ -1,0 +1,76 @@
+{
+  "network": "ethereum mainnet",
+  "fork": "shanghai",
+  "source": "public archive JSON-RPC (https://eth.drpc.org), captured 2026-12-29",
+  "selection_rule": "Fixed before any timing: every 200,000th block from 17,100,000 to 19,300,000. Contention is measured afterwards, never used to choose. Synthetic loads supply the low and high extremes.",
+  "excluded": [],
+  "development": [
+    {
+      "number": 18000000,
+      "file": "18000000.json.gz",
+      "input_hash": "0x066c72229e6e208526dba7fcd80b37c9ca65f8c524beea0e39fa8cf9ee08c2f1"
+    }
+  ],
+  "evaluation": [
+    {
+      "number": 17100000,
+      "file": "17100000.json.gz",
+      "input_hash": "0xf076e39955ddac30e685522497c5da5826c79bed06a43c53677b6153b5a1c1f9"
+    },
+    {
+      "number": 17300000,
+      "file": "17300000.json.gz",
+      "input_hash": "0xd00433ce376edadc32b7ae92eb3748af35c756e01f3f68ef7aee4de9eb8cc610"
+    },
+    {
+      "number": 17500000,
+      "file": "17500000.json.gz",
+      "input_hash": "0x8d3a6f9d1f5c70b7985c8a5f05fc48a47914ee426cbe439d2de0a456798fdfbb"
+    },
+    {
+      "number": 17700000,
+      "file": "17700000.json.gz",
+      "input_hash": "0x49ca6e5b22e4c354f884d01606026ddf63a3b8743139fdc16ff1fdc6f73af24d"
+    },
+    {
+      "number": 17900000,
+      "file": "17900000.json.gz",
+      "input_hash": "0xaa8b460f5674bc56e4df4acb374c5947e0257b277ac49e1017a698481524dda8"
+    },
+    {
+      "number": 18100000,
+      "file": "18100000.json.gz",
+      "input_hash": "0xa784851e77df552e96845d9e31046f83dfade0576bea17a7ccd629ea46188313"
+    },
+    {
+      "number": 18300000,
+      "file": "18300000.json.gz",
+      "input_hash": "0x20c0c1abbdf9f331988e7d0d4a6d90aa3444d050447c822e6fb272e1c6883ac1"
+    },
+    {
+      "number": 18500000,
+      "file": "18500000.json.gz",
+      "input_hash": "0x710fcd68b5634174f26bd6ee7e37d0ec16ead3c3b4cb01afdb1daa360ecc90ad"
+    },
+    {
+      "number": 18700000,
+      "file": "18700000.json.gz",
+      "input_hash": "0x9e35d8b53d8a2d287dd582680235e0b5f5bf6b1b525648841df93b9925d62307"
+    },
+    {
+      "number": 18900000,
+      "file": "18900000.json.gz",
+      "input_hash": "0xcd637ec36718ecaface3ab08692aae0a943900321f413ba85180bd368f6b640a"
+    },
+    {
+      "number": 19100000,
+      "file": "19100000.json.gz",
+      "input_hash": "0x070bea63dff1dcf3b67b5419940814e48911004ce91a0c049ffaeaf10c91be6a"
+    },
+    {
+      "number": 19300000,
+      "file": "19300000.json.gz",
+      "input_hash": "0x54a38529833e09655177e2b9b9ca628c96e2dcb96704fcff391ef0a543e85476"
+    }
+  ]
+}
