@@ -1,0 +1,11 @@
+CPU(s): 20
+Model name: 13th Gen Intel(R) Core(TM) i7-1370P
+Thread(s) per core: 2
+Core(s) per socket: 10
+L3 cache: 24 MiB (1 instance)
+rustc 1.91.0 (f8297e351 2025-10-28)
+Linux 6.18.58.1-microsoft-standard-WSL2
+load: 671 ms
+verification: 7690 ms
+repeats: 10 after 2 warmups, caches warm
+peak memory VmHWM:	   73316 kB
