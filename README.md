@@ -1,6 +1,6 @@
 # Parallel Ethereum execution
 
-Replays historical mainnet blocks with stock [revm](https://github.com/bluealloy/revm), serially and with a speculative scheduler, and refuses to report a timing unless both agree exactly. revm is the interpreter. The scheduler, the frozen inputs and the measurements are this project's work.
+Replays historical mainnet blocks with stock [revm](https://github.com/bluealloy/revm), serially and with a speculative scheduler, and refuses to report a timing unless both agree exactly. revm is the interpreter. This project adds the scheduler, capture tools and benchmarks.
 
 ```text
 make test      # 11 acceptance tests, offline
@@ -79,3 +79,9 @@ Why:
 It helps clearly at 2 workers. From 4 workers up the difference is within the noise. The before runs used 4 repeats.
 
 Limits: 12 blocks from one fork, one laptop with mixed fast and slow cores, state already in memory. A node that reads state from disk would gain more from speculation than this shows.
+
+## License
+
+The original code and documentation are licensed under [Apache 2.0](LICENSE).
+The license excludes the Ethereum mainnet data and third-party contract bytecode
+in `fixtures/*.json.gz`. See the [capture manifest](fixtures/evaluation.json) for the source and block selection.
